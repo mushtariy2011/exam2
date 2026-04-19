@@ -464,6 +464,237 @@ display: flex;
 }
 
 
+
+.third__card{
+    width: 204px;
+  height:360px;
+
+padding-left: 12px;
+padding-top: 40px;
+border-radius: 15px;
+border: 1px solid #ECECEC;
+  position: relative;
+}
+.third__card--div1{
+  background-color: white;
+  width: 64px;
+  height: 30px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 15px;
+display: flex;
+  align-items: center;
+  justify-content:center ;
+ 
+  background-color:#3BB77E;
+ 
+}
+
+.third__card--div2{
+  background-color: white;
+  width: 64px;
+  height: 30px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 15px;
+display: flex;
+  align-items: center;
+  justify-content:center ;
+ 
+  background-color:#3BB77E;
+ 
+}
+
+.third__card--title{
+      font-family: "Lato", sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      color: #ADADAD;
+}
+
+.third__card--subtitle{
+   font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 16px; 
+   color: #253D4E;
+}
+
+.third__card--difinition{
+     font-family: "Lato", sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+}
+
+.third__card--span{
+  color: #3BB77E;
+}
+.third__card--new{
+  color: #3BB77E;
+  font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 18px;
+}
+.third__card--older{
+    font-family: "Quicksand", sans-serif; 
+   font-weight: 600px;
+   font-size: 14px;
+   color: #ADADAD;
+}
+.third__card--btn{
+  background-color: #DEF9EC;
+   font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 14px;
+   color: #3BB77E;
+   border: none;
+   width: 68px;
+   height: 33px;
+}
+
+.four__card{
+  width: 204px;
+  height:360px;
+
+padding-left: 12px;
+padding-top: 40px;
+border-radius: 15px;
+border: 1px solid #ECECEC;
+  position: relative;
+}
+.four__card--div{
+  background-color: white;
+  width: 64px;
+  height: 30px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 15px;
+display: flex;
+  align-items: center;
+  justify-content:center ;
+ 
+  background-color: #3BB77E;
+ 
+}
+.four__card--title{
+      font-family: "Lato", sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      color: #ADADAD;
+}
+.four__card--subtitle{
+   font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 16px; 
+   color: #253D4E;
+}
+.four__card--difinition{
+     font-family: "Lato", sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+}
+.four__card--span{
+  color: #3BB77E;
+}
+.four__card--new{
+  color: #3BB77E;
+  font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 18px;
+}
+.four__card--older{
+    font-family: "Quicksand", sans-serif; 
+   font-weight: 600px;
+   font-size: 14px;
+   color: #ADADAD;
+}
+.four__card--btn{
+  background-color: #DEF9EC;
+   font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 14px;
+   color: #3BB77E;
+   border: none;
+   width: 68px;
+   height: 33px;
+}
+
+
+.fife__card{
+  width: 204px;
+  height:360px;
+
+padding-left: 12px;
+padding-top: 40px;
+border-radius: 15px;
+border: 1px solid #ECECEC;
+  position: relative;
+}
+.fife__card--div{
+  background-color: white;
+  width: 64px;
+  height: 30px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 15px;
+display: flex;
+  align-items: center;
+  justify-content:center ;
+ 
+  background-color: #3BB77E;
+ 
+}
+.fife__card--title{
+      font-family: "Lato", sans-serif;
+      font-weight: 400;
+      font-size: 12px;
+      color: #ADADAD;
+}
+.fife__card--subtitle{
+   font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 16px; 
+   color: #253D4E;
+}
+.fife__card--difinition{
+     font-family: "Lato", sans-serif;
+      font-weight: 400;
+      font-size: 16px;
+}
+.fife__card--span{
+  color: #3BB77E;
+}
+.fife__card--new{
+  color: #3BB77E;
+  font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 18px;
+}
+.fife__card--older{
+    font-family: "Quicksand", sans-serif; 
+   font-weight: 600px;
+   font-size: 14px;
+   color: #ADADAD;
+}
+.fife__card--btn{
+  background-color: #DEF9EC;
+   font-family: "Quicksand", sans-serif; 
+   font-weight: 700px;
+   font-size: 14px;
+   color: #3BB77E;
+   border: none;
+   width: 68px;
+   height: 33px;
+}
+
+
 .cards__cards--second{
   display: flex;
   flex-direction: column;
